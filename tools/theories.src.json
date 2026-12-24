@@ -1,1 +1,173 @@
-<�s�D
+{
+ "schema": "theories-src/1",
+ "note": "The theories this webapp lists, in neutral wording. Each is the family's open working theory, not checked. Evidence IDs are resolved against the central catalogue (data/core/records on main) and the site's registers by tools/theories_sync.py; only the fields below are published.",
+ "theories": [
+  {
+   "id": "TH-01",
+   "title": "Twelve-year gaps between a refused arrangement and a registration",
+   "added": "2026-10-26",
+   "status": "open",
+   "status_label": "Open · partly matches the records",
+   "summary": "On three lines of the land’s history (woodland, green, house), a permissive arrangement the family refused was followed by a deed or registration in another name roughly 12 years later: 1949 to 1961, 1958/9 to 1970, 1974 to 1983. Twelve years is the limitation period for recovering land.",
+   "for": [
+    ["EV-0040", "1961 deed recited on the woodland title"],
+    ["EV-0039", "1958/9 tenancy offer"],
+    ["EV-0044", "1970 green registration"],
+    ["EV-0050", "31 Oct 1974 licence letters"],
+    ["EV-0066", "1983 application to register the house"]
+   ],
+   "against": [
+    "Across all landholder moves from 1928 to 1988 there is no regular 12-year rhythm; the gap holds per line, not as a cycle.",
+    "A green registration rests on 20 years' use as of right, not 12 years' possession.",
+    "Only three lines, and the start dates were picked after the pattern was noticed."
+   ],
+   "test": "Any record showing whether the occupier was told at each step (missing-records MR-0007, MR-0010, MR-0017, MR-0012, MR-0020, MR-0021).",
+   "tests_ids": ["MR-0007", "MR-0010", "MR-0017", "MR-0012", "MR-0020", "MR-0021"],
+   "see": [["Evidence catalogue", "/catalogue/"]]
+  },
+  {
+   "id": "TH-02",
+   "title": "The 1974 letters did the work of an enforcement that was running out of time",
+   "added": "2026-10-26",
+   "status": "open",
+   "status_label": "Open · not checked",
+   "summary": "Leave to enforce the 1962 possession order was given in September 1974, about 12 weeks before the order's 12-year anniversary. The warrant was withdrawn on 31 Oct 1974 for lack of notice, and the licence letters are dated the same day. The Court of Appeal later held that those letters turned the occupation into a licence.",
+   "for": [
+    ["EV-0049", "withdrawal of the 1974 warrant"],
+    ["EV-0050", "31 Oct 1974 licence letters"]
+   ],
+   "against": [
+    "The House of Lords held in 1999 (Lowsley v Forbes) that the 12-year limit on actions on a judgment does not stop execution itself, so the clock may not have bound anyone in law."
+   ],
+   "test": "The 1974 leave application and its sworn statement (MR-0012). The county court replied that it holds nothing because of age (MR-0014).",
+   "tests_ids": ["MR-0012", "MR-0014"],
+   "see": [["Evidence catalogue", "/catalogue/"]]
+  },
+  {
+   "id": "TH-03",
+   "title": "Bodies with records at stake answer on process, not substance",
+   "added": "2026-10-27",
+   "status": "open",
+   "status_label": "Open · our coding, not checked",
+   "summary": "In the request correspondence (913 emails, 57 bodies), the bodies that hold registration, demolition and burial records reply about process and rarely address the events asked about, while archives and museums with nothing at stake explain their searches in detail.",
+   "for": [
+    ["TOC-F03", "Vale of Glamorgan Council reply"],
+    ["TOC-F04", "Heneb (HER) reply"],
+    ["TOC-L10", "HM Land Registry reply"]
+   ],
+   "against": [
+    "Narrow searches, old files and routine destruction explain many short replies without any intent.",
+    "The counts come from our own coding of the emails, which no one else has checked."
+   ],
+   "test": "Internal reviews and regulator decisions that require a body to show the search it made.",
+   "tests_ids": [],
+   "see": [["That Old Chestnut", "https://cedwyn.bucklerfamily.estate/that-old-chestnut/"]]
+  },
+  {
+   "id": "TH-04",
+   "title": "First “not held” replies can understate what a body holds",
+   "added": "2026-11-03",
+   "status": "open",
+   "status_label": "Open · two cases so far",
+   "summary": "Two bodies first replied that they held nothing in scope, then produced a record after a challenge or a fresh look.",
+   "for": [
+    ["TOC-F01", "Amgueddfa Cymru – Museum Wales reply"],
+    ["TOC-F02", "Historic England reply"]
+   ],
+   "against": [
+    "In both cases the holder corrected the reply itself; an ordinary search error explains it.",
+    "Two cases do not make a pattern."
+   ],
+   "test": "Track every “not held” reply for a later find, and ask each body for the search terms it used.",
+   "tests_ids": [],
+   "see": [
+    ["Peekaboo", "https://cedwyn.bucklerfamily.estate/peekaboo/"],
+    ["That Old Chestnut", "https://cedwyn.bucklerfamily.estate/that-old-chestnut/"]
+   ]
+  },
+  {
+   "id": "TH-05",
+   "title": "A 1928 end to rent would have barred any action to recover the house about 1940",
+   "added": "2026-11-02",
+   "status": "open",
+   "status_label": "Open · not checked",
+   "summary": "The family's c.1974 statement records that the last rent was paid in 1928. If the house parcel stopped being let then, any right to recover it accrued in 1928 and was barred about twelve years later, before the 1949 re-grant and the 1955 date the 1987 court used.",
+   "for": [["GHF-E196-01", "the family's c.1974 statement"]],
+   "against": [
+    "The 1987 judgment records rent arrears in the mid-1930s and late 1940s, which implies a tenancy continuing after 1928.",
+    "The 1928 rent receipt has not been found; only a later diary reference is held."
+   ],
+   "test": "The estate rental books and plan book for c.1938–44, and any 1928 estate rental that drops the house parcel.",
+   "tests_ids": [],
+   "see": [["Evidence catalogue", "/catalogue/"]]
+  },
+  {
+   "id": "TH-06",
+   "title": "Bounced-notice theory",
+   "added": "2026-11-03",
+   "status": "tested",
+   "status_label": "Tested · the records so far do not match it",
+   "summary": "Some recipients of the family's record-preservation notices might be able to read emails that show as bounced on the sender's side, so that a bounce would leave room to write later that no notice arrived, and to date any disposal of records before the first notice they accept.",
+   "for": [],
+   "against": [
+    "All four bounces to these recipients (February, June, August and September 2026) were refused by the recipient's own mail server at the address check, before the message text is sent, so the text never reached them.",
+    "Each bounce went to a closed or wrong address; each recipient had a working address that accepted the notices.",
+    "The preservation notice of 28 September 2026 did not bounce for any of these recipients.",
+    "Bounces are common in the family's mailbox overall, across many unrelated recipients.",
+    "No recipient has dated a disposal of records to a time after a bounce."
+   ],
+   "test": "A subject access request for each recipient's mail-gateway logs (accepted, refused, quarantined) for the family's emails; a message trace for the 28 September notice.",
+   "tests_ids": [],
+   "see": [["That Old Chestnut", "https://cedwyn.bucklerfamily.estate/that-old-chestnut/"]]
+  },
+  {
+   "id": "TH-07",
+   "title": "The Williams family held Tŷ Mawr as freeholders, and the holding was reduced parcel by parcel",
+   "added": "2026-11-12",
+   "status": "open",
+   "status_label": "Open · not checked",
+   "summary": "The family's central working theory. The Williams family may have held Tŷ Mawr and land around it as a family of standing in the parish, owning as well as occupying it, rather than as tenants of the lord of the manor. On this reading the holding was reduced parcel by parcel over generations, and later records came to describe the family's occupation as a tenancy, then as permissive, then as adverse.",
+   "for": [
+    ["EV-0211", "1824 Stewart survey: “Cedfin or Ty Mawr Farm”"],
+    ["EV-0215", "c.1841 tithe: John Williams on 36 numbered plots"],
+    ["GHF-E196-01", "the family's c.1974 statement"]
+   ],
+   "against": [
+    "The c.1841 tithe enters John Williams as occupier of the 36 plots, not as landowner: the landowner column names the Marquess of Bute for 33 of them and the Revd James Evans (glebe) for 3.",
+    "The 1824 survey is the Bute estate's own survey of its lands, and it includes the farm.",
+    "Cardiff Records (vol. 2) records the manor of Llandough as bought by the Earl of Bute in 1793, after Tewkesbury Abbey, the Crown's grant of 1543 and the Herberts and their heirs.",
+    "No deed, will or settlement putting the house in Williams ownership has been found yet.",
+    "The 1987 Court of Appeal decided possession for the registered side, on the record then before it."
+   ],
+   "test": "The free tenants named in the 1545 Llandough rent-roll and the 1596 manorial survey (both manors then had free tenants as well as demesne and copyhold); the schedule of the 1793 sale of the manor to the Earl of Bute, to see whether the house was demesne or a free tenant's holding; and any Williams deed, will or settlement for Llandough before 1824.",
+   "tests_ids": [],
+   "see": [["Evidence catalogue", "/catalogue/"]]
+  },
+  {
+   "id": "TH-08",
+   "title": "In the 1931 mineral lease the Mountjoy/Bute side held under Rhymney Iron rather than granting",
+   "added": "2026-12-24",
+   "status": "open",
+   "status_label": "Open · Gazette face only, not proof",
+   "summary": "The two London Gazette notices of 9 November 2011 (issue 59962) disclaim the Crown's title to land at Cwmbargoed, Merthyr Tydfil, that had vested in it from Mountjoy Limited (00179977). The leasehold notice gives the interest as 'Unregistered Leasehold' and the instrument as a conveyance dated 16 January 1931 made between Rhymney Iron Company (1) and Mountjoy Limited (2). On the face of that notice Mountjoy is the lessee and Rhymney Iron the grantor, so the reading that the Mountjoy/Bute side held rather than granted in this 1931 mineral lease is moderate-high on the Gazette face, not proof. What it does not show: neither notice names Llandough, Leckwith, Cogan or Penarth land, so it does not itself connect the 1931 lease to the farm; and the 1931 instrument has not been read.",
+   "for": [
+    ["L-59962-1473803", "London Gazette, 9 November 2011, issue 59962: Notice of Disclaimer, interest 'Unregistered Leasehold'; conveyance dated 16 January 1931 between Rhymney Iron Company (1) and Mountjoy Limited (2); land at Cwmbargoed, Merthyr Tydfil"],
+    ["L-59962-1473802", "London Gazette, 9 November 2011, issue 59962: Notice of Disclaimer, interest 'Unregistered Freehold'; land at Cwmbargoed under a conveyance of sale of freehold land to Mountjoy Limited dated 25 December 1938"]
+   ],
+   "against": [
+    "The notices name only land at Cwmbargoed, Merthyr Tydfil; no Llandough, Leckwith, Cogan or Penarth land is named, so the party order speaks directly to no part of the farm's title.",
+    "It is a Gazette recital, not the deed. The 1931 instrument has not been read; the Government Legal Department said on 23 December 2026 that it holds no copy, while a copy appears to survive in Glamorgan Archives DB/I/42 (catalogue only, not seen). The leasehold notice calls the instrument a 'Conveyance' in one field and a 'Lease' in another, so its operative effect is unread.",
+    "The Government Legal Department's reversed, unnumbered listing of the two notices has a high innocent explanation: both bear the same T S reference BV21111179/1/SAS, the same date (10 October 2011) and the same signatory.",
+    "The separate freehold notice recites a 25 December 1938 conveyance of freehold land to Mountjoy Limited, so the 1931 leasehold notice does not show that Mountjoy held only as lessee or never as freeholder.",
+    "The owner's assessment, kept as his: design low/unproved, exhibit high, threshold not met; moderate-high on the Gazette face, not proof."
+   ],
+   "test": "Read the 16 January 1931 lease itself (Glamorgan Archives DB/I/42, Bute mineral lease copies, catalogue only, and Powell Duffryn's lease register DPD/4/10/2 as a possible second copy), the 25 December 1938 conveyance, and the Government Legal Department files BV21111179/1 and /2, to confirm the operative words, the parties and the property. Preservation: the GLD said on 23 December 2026 that the two files 'have been preserved for the time being' and future retention will be considered after the correspondence. A consolidated follow-up asking for a firm hold, written notice before destruction and transfer to The National Archives is still unsent; it lacks requests to preserve the handling file, drafts and metadata, the amalgamation is queued, and it is in the gate. Nothing has been sent.",
+   "tests_ids": [],
+   "see": [
+    ["London Gazette L-59962-1473803 (leasehold disclaimer)", "https://www.thegazette.co.uk/notice/L-59962-1473803"],
+    ["London Gazette L-59962-1473802 (freehold disclaimer)", "https://www.thegazette.co.uk/notice/L-59962-1473802"],
+    ["Evidence catalogue", "/catalogue/"]
+   ]
+  }
+ ]
+}
